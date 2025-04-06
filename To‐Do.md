@@ -1,8 +1,8 @@
 ## Edasised ülesanded
 
-* Barbora scraper valmis
-* Prisma scraper valmis
-* Rimi scraper valmis
+* Barbora scraper
+* Prisma scraper
+* Rimi scraper
 * Scraperite ühendamine üheks funktsionaalsuseks
 * Scrapemiste ajastamine
 * Ostukorvifunktsionaalsuse lisamine andmebaasi
