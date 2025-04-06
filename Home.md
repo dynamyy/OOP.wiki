@@ -1,11 +1,11 @@
 ## Edasised ülesanded
 
-* Barbora scraper
-* Prisma scraper
-* Rimi scraper
-* Scraperite ühendamine üheks funktsionaalsuseks
-* Scrapemiste ajastamine
-* Ostukorvifunktsionaalsuse lisamine andmebaasi
+* Barbora scraper K
+* Prisma scraper T
+* Rimi scraper K
+* Scraperite ühendamine üheks funktsionaalsuseks E
+* Scrapemiste ajastamine T/K/E
+* Ostukorvifunktsionaalsuse lisamine andmebaasi T
 * Toodete filtreerimine
 * Hindade muutmise funktsionaalsus
 * Ostukorviteenus
