@@ -3,7 +3,7 @@
 * Barbora scraper K
 * Prisma scraper T
 * Rimi scraper K
-* Lehe lõppu scrollimise meetodi optimeerimine E
+* Lehe lõppu scrollimise meetodi optimeerimine E (palju parem - võimalik, et saab veel pisut arendada, kuid suurt vajadust selleks pole)
 * Scraperite ühendamine üheks funktsionaalsuseks E (tehtud)
 * Scrapemiste ajastamine T/K/E
 * Ostukorvifunktsionaalsuse lisamine andmebaasi T
