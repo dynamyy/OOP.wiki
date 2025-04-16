@@ -4,7 +4,7 @@
 * Prisma scraper T
 * Rimi scraper K
 * Lehe lõppu scrollimise meetodi optimeerimine E
-* Scraperite ühendamine üheks funktsionaalsuseks E
+* Scraperite ühendamine üheks funktsionaalsuseks E (tehtud)
 * Scrapemiste ajastamine T/K/E
 * Ostukorvifunktsionaalsuse lisamine andmebaasi T
 * Toodete filtreerimine
