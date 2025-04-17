@@ -5,7 +5,7 @@
 * Rimi scraper K
 * Lehe lõppu scrollimise meetodi optimeerimine E (palju parem - võimalik, et saab veel pisut arendada, kuid suurt vajadust selleks pole)
 * Scraperite ühendamine üheks funktsionaalsuseks E (tehtud)
-* Scrapemiste ajastamine T/K/E
+* Scrapemiste ajastamine T/K/E (E - tehtud)
 * Ostukorvifunktsionaalsuse lisamine andmebaasi T
 * Toodete filtreerimine
 * Hindade muutmise funktsionaalsus
