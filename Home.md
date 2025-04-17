@@ -8,7 +8,7 @@
 * Scrapemiste ajastamine T/K/E (E - tehtud)
 * Ostukorvifunktsionaalsuse lisamine andmebaasi T
 * Toodete filtreerimine
-* Hindade muutmise funktsionaalsus
+* Hindade muutmise funktsionaalsus K
 * Ostukorviteenus
 * Veebilehe jaoks frontend
 * Kasutajate süsteem, et ostukorve salvestada
