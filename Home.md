@@ -1,8 +1,8 @@
 ## Edasised ülesanded
 
-* Barbora scraper K
+* Barbora scraper K (tehtud)
 * Prisma scraper T
-* Rimi scraper K
+* Rimi scraper K (tehtud)
 * Lehe lõppu scrollimise meetodi optimeerimine E (palju parem - võimalik, et saab veel pisut arendada, kuid suurt vajadust selleks pole)
 * Scraperite ühendamine üheks funktsionaalsuseks E (tehtud)
 * Scrapemiste ajastamine T/K/E (E - tehtud)
