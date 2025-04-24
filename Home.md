@@ -13,3 +13,4 @@
 * Veebilehe jaoks frontend
 * Kasutajate süsteem, et ostukorve salvestada
 * API süsteem
+* Logimine
