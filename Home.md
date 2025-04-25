@@ -8,9 +8,9 @@
 * [x] Scraperite ühendamine üheks funktsionaalsuseks E (tehtud)
 * [x] Scrapemiste ajastamine T/K/E (E - tehtud)
 * [x] Ostukorvifunktsionaalsuse lisamine andmebaasi T (tehtud)
-* [] Toodete filtreerimine T
-* [] Hindade muutmise funktsionaalsus K
-* [] Ostukorviteenus T
+* [ ] Toodete filtreerimine T
+* [ ] Hindade muutmise funktsionaalsus K
+* [ ] Ostukorviteenus T
 * Veebilehe jaoks frontend
 * [x] Kasutajate süsteem E (Peamine funktsionaalsus olemas)
 
