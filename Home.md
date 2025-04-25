@@ -16,6 +16,7 @@
 
 
 ### 3. etapp
+* [ ] Scraperite töökindluses veendumine (erindite juurde lisamine ja haldus)
 * [ ] Logimine
 * [ ] Kasutajate süsteemi edasiarendus
     * [ ] Poodide kliendikaartide olemasolu valik
