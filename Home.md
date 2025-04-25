@@ -18,6 +18,7 @@
 ### 3. etapp
 * [ ] Logimine
 * [ ] Kasutajate süsteemi edasiarendus
+    * [ ] Poodide kliendikaartide olemasolu valik
     * [ ] Kasutaja kustutamine
     * [ ] Parooli muutmine
     * [ ] Parooli krüpteerimine registreerimisel ja sisselogimisel frontendis enne kui backendi saadetakse?
