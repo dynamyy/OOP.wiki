@@ -26,6 +26,8 @@
 * [ ] Ostukorv
     * [ ] Toodete otsing ostukorvi lehel
     * [ ] Kasutaja valikute põhjal ostukorvide hindade arvutamine erinevates poodides
+* [ ] Valedest / aegunud hindadest teadaandmise võimalus, võiks kuvada samaaegselt scrapetud hinda ja kasutajate märgitud hinda
+    * [ ] Mingi trust algoritm, mis kasutajate sisendi põhjal otsustaks kasutajate märgitud hinna
 
 
 ### Lisad
