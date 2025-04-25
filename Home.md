@@ -13,8 +13,9 @@
 * Ostukorviteenus T
 * Veebilehe jaoks frontend
 * Kasutajate süsteem, et ostukorve salvestada E (Peamine funktsionaalsus olemas)
-* API süsteem
 
 
 ### 3. etapp
 * Logimine
+* Kasutajate süsteemi edasiarendus
+>* a
