@@ -18,4 +18,15 @@
 ### 3. etapp
 * Logimine
 * Kasutajate süsteemi edasiarendus
->* a
+    * Kasutaja kustutamine
+    * Parooli muutmine
+    * Parooli krüpteerimine registreerimisel ja sisselogimisel frontendis enne kui backendi saadetakse?
+* Toodete kuvamine toodete lehel
+* Ostukorv
+    * Toodete otsing ostukorvi lehel
+    * Kasutaja valikute põhjal ostukorvide hindade arvutamine erinevates poodides
+
+
+### Lisad
+* Meiliaadressi kinnitamine registeerimisel (ehk kasutajat ei aktiveerita enne kui meiliaadress on kinnitatud)
+* AuthTokeni kohene invalideerimine peale väljalogimist
