@@ -25,7 +25,9 @@
     * [ ] Parooli krüpteerimine registreerimisel ja sisselogimisel frontendis enne kui backendi saadetakse?
 * [ ] Toodete kuvamine toodete lehel
 * [ ] Ostukorv
+    * [ ] Ostukorvide kuvamine
     * [ ] Toodete otsing ostukorvi lehel
+    * [ ] Mitte sobivate toodete valimine
     * [ ] Kasutaja valikute põhjal ostukorvide hindade arvutamine erinevates poodides
 * [ ] Valedest / aegunud hindadest teadaandmise võimalus, võiks kuvada samaaegselt scrapetud hinda ja kasutajate märgitud hinda
     * [ ] Mingi trust algoritm, mis kasutajate sisendi põhjal otsustaks kasutajate märgitud hinna
@@ -34,3 +36,4 @@
 ### Lisad
 * [ ] Meiliaadressi kinnitamine registeerimisel (ehk kasutajat ei aktiveerita enne kui meiliaadress on kinnitatud)
 * [ ] AuthTokeni kohene invalideerimine peale väljalogimist
+* [ ] HTTPS?
