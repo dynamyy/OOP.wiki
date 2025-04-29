@@ -21,9 +21,9 @@
 * [ ] Hindade muutmise funktsionaalsus (K)
 * [ ] Logimine
 * [ ] Kasutajate süsteemi edasiarendus
-    * [x] Poodide kliendikaartide olemasolu valik
+    * [x] Poodide kliendikaartide olemasolu valik (E)
     * [ ] Kasutaja kustutamine
-    * [x] Parooli muutmine
+    * [x] Parooli muutmine (E)
 * [ ] Toodete kuvamine toodete lehel
 * [ ] Ostukorv
     * [ ] Ostukorvide kuvamine
