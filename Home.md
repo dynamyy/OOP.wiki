@@ -21,10 +21,9 @@
 * [ ] Hindade muutmise funktsionaalsus (K)
 * [ ] Logimine
 * [ ] Kasutajate süsteemi edasiarendus
-    * [ ] Poodide kliendikaartide olemasolu valik
+    * [x] Poodide kliendikaartide olemasolu valik
     * [ ] Kasutaja kustutamine
     * [ ] Parooli muutmine
-    * [ ] Parooli krüpteerimine registreerimisel ja sisselogimisel frontendis enne kui backendi saadetakse?
 * [ ] Toodete kuvamine toodete lehel
 * [ ] Ostukorv
     * [ ] Ostukorvide kuvamine
@@ -37,5 +36,7 @@
 
 ### Lisad
 * [ ] Meiliaadressi kinnitamine registeerimisel (ehk kasutajat ei aktiveerita enne kui meiliaadress on kinnitatud)
+* [ ] Parooli meili kaudu uuendamine ehk unustatud paroolide uuendamise võimalus
+* [ ] Hüpikaken authTokeni aegumisest teadaandmiseks
 * [ ] AuthTokeni kohene invalideerimine peale väljalogimist
 * [ ] HTTPS?
