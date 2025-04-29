@@ -9,7 +9,6 @@
 * [x] Scrapemiste ajastamine (E)
 * [x] Ostukorvifunktsionaalsuse lisamine andmebaasi (T)
 * [ ] Toodete filtreerimine (T)
-* [ ] Hindade muutmise funktsionaalsus (K)
 * [ ] Ostukorviteenus (T)
 * Veebilehe jaoks frontend
 * [x] Kasutajate süsteem (E) (Peamine funktsionaalsus olemas)
@@ -19,6 +18,7 @@
 * [ ] Scraperite töökindluses veendumine (erindite juurde lisamine ja haldus) K
 * [ ] Scraperitega toodete piltide andmebaasi salvestamine K
 * [ ] Lisa API-d K
+* [ ] Hindade muutmise funktsionaalsus (K)
 * [ ] Logimine
 * [ ] Kasutajate süsteemi edasiarendus
     * [ ] Poodide kliendikaartide olemasolu valik
