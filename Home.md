@@ -23,7 +23,7 @@
 * [ ] Kasutajate süsteemi edasiarendus
     * [x] Poodide kliendikaartide olemasolu valik
     * [ ] Kasutaja kustutamine
-    * [ ] Parooli muutmine
+    * [x] Parooli muutmine
 * [ ] Toodete kuvamine toodete lehel
 * [ ] Ostukorv
     * [ ] Ostukorvide kuvamine
