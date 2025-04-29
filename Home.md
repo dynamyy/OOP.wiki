@@ -16,7 +16,9 @@
 
 
 ### 3. etapp
-* [ ] Scraperite töökindluses veendumine (erindite juurde lisamine ja haldus)
+* [ ] Scraperite töökindluses veendumine (erindite juurde lisamine ja haldus) K
+* [ ] Scraperitega toodete piltide andmebaasi salvestamine K
+* [ ] Lisa API-d K
 * [ ] Logimine
 * [ ] Kasutajate süsteemi edasiarendus
     * [ ] Poodide kliendikaartide olemasolu valik
