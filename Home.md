@@ -24,12 +24,12 @@
     * [x] Poodide kliendikaartide olemasolu valik (E)
     * [ ] Kasutaja kustutamine
     * [x] Parooli muutmine (E)
-* [ ] Toodete kuvamine toodete lehel
-* [ ] Ostukorv
-    * [ ] Ostukorvide kuvamine
+* [x] Toodete kuvamine toodete lehel
+* [ ] Ostukorv (T)
+    * [ ] Ostukorvide kuvamine (T)
     * [ ] Toodete otsing ostukorvi lehel
     * [ ] Mitte sobivate toodete valimine
-    * [ ] Kasutaja valikute põhjal ostukorvide hindade arvutamine erinevates poodides
+    * [ ] Kasutaja valikute põhjal ostukorvide hindade arvutamine erinevates poodides (T)
 * [ ] Valedest / aegunud hindadest teadaandmise võimalus, võiks kuvada samaaegselt scrapetud hinda ja kasutajate märgitud hinda
     * [ ] Mingi trust algoritm, mis kasutajate sisendi põhjal otsustaks kasutajate märgitud hinna
 
@@ -40,3 +40,4 @@
 * [ ] Hüpikaken authTokeni aegumisest teadaandmiseks
 * [ ] AuthTokeni kohene invalideerimine peale väljalogimist
 * [ ] HTTPS?
+* [ ] Meiliteavitus kasutajale, kui mingi kindel toode läheb soodukasse
