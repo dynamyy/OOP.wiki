@@ -19,7 +19,7 @@
 * [X] Scraperitega toodete piltide andmebaasi salvestamine (K)
 * [ ] Lisa API-d (K)
 * [ ] Hindade muutmise funktsionaalsus (K)
-* [ ] Logimine
+* [ ] Logimine (K)
 * [ ] Kasutajate süsteemi edasiarendus
     * [x] Poodide kliendikaartide olemasolu valik (E)
     * [ ] Kasutaja kustutamine
