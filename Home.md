@@ -20,9 +20,9 @@
 * [ ] Lisa API-d (K)
 * [ ] Hindade muutmise funktsionaalsus (K)
 * [X] Logimine
-* [ ] Kasutajate süsteemi edasiarendus
+* [x] Kasutajate süsteemi edasiarendus (E)
     * [x] Poodide kliendikaartide olemasolu valik (E)
-    * [ ] Kasutaja kustutamine
+    * [x] Kasutaja kustutamine (E)
     * [x] Parooli muutmine (E)
 * [x] Toodete kuvamine toodete lehel
 * [ ] Ostukorv (T)
