@@ -27,8 +27,8 @@
 * [x] Toodete kuvamine toodete lehel
 * [ ] Ostukorv (T)
     * [ ] Ostukorvide kuvamine (T)
-    * [ ] Toodete otsing ostukorvi lehel
-    * [ ] Mitte sobivate toodete valimine
+    * [x] Toodete otsing ostukorvi lehel
+    * [x] Mitte sobivate toodete valimine
     * [ ] Kasutaja valikute põhjal ostukorvide hindade arvutamine erinevates poodides (T)
 * [ ] Valedest / aegunud hindadest teadaandmise võimalus, võiks kuvada samaaegselt scrapetud hinda ja kasutajate märgitud hinda
     * [ ] Mingi trust algoritm, mis kasutajate sisendi põhjal otsustaks kasutajate märgitud hinna
