@@ -18,7 +18,7 @@
 * [X] Scraperite töökindluses veendumine (erindite juurde lisamine ja haldus) (K)
 * [X] Scraperitega toodete piltide andmebaasi salvestamine (K)
 * [ ] Lisa API-d (K)
-* [ ] Hindade muutmise funktsionaalsus (K)
+* [X] Hindade muutmise funktsionaalsus (K)
 * [X] Logimine
 * [x] Kasutajate süsteemi edasiarendus (E)
     * [x] Poodide kliendikaartide olemasolu valik (E)
