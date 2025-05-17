@@ -17,7 +17,7 @@
 ### 3. etapp
 * [X] Scraperite töökindluses veendumine (erindite juurde lisamine ja haldus) (K)
 * [X] Scraperitega toodete piltide andmebaasi salvestamine (K)
-* [X] Docker ja veebilehe üles panek (K)
+* [X] Docker ja rankenduse üles panek (K)
 * [X] Hindade muutmise funktsionaalsus (K)
 * [X] Logimine
 * [x] Kasutajate süsteemi edasiarendus (E)
